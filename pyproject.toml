@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+
+[project]
+name = "mltools-gueye"          # nom UNIQUE sur PyPI
+version = "0.1.0"
+description = "Utilitaires ML légers : normalisation, split, encodage"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "GUEYE", email = "adamarahma99@gmail.com"}
+]
+keywords = ["machine learning", "preprocessing", "data science"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy>=1.24"
+]
+
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0",
+  "pytest-cov",
+  "ruff",
+  "mypy",
+]
+
+
+[project.urls]
+Homepage = "https://github.com/Adama-gueye/mltools_adama"
+Repository = "https://github.com/Adama-gueye/mltools_adama"
+"Bug Tracker" = "https://github.com/Adama-gueye/mltools_adama/issues"
+
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mltools"]

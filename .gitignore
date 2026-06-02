@@ -1,0 +1,15 @@
+echo '.venv/' >> .gitignore
+echo '__pycache__/' >> .gitignore
+echo '*.egg-info/' >> .gitignore
+echo 'dist/' >> .gitignore
+echo '.pytest_cache/' >> .gitignore
+
+.venv/
+.venv*/
+venv/
+venv*/
+env/
+env*/
+
+.pypirc
+~/.pypirc
